@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1b1e2e">
+  <title>Special Gift 💜</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Floating Hearts -->
+<div class="hearts-container"></div>
+
+<!-- 🩺 Medical Dream Layer -->
+<div class="dental-layer">
+  <span class="dental-icon d1">🩺</span>
+  <span class="dental-icon d2">✨</span>
+  <span class="dental-icon d3">⚕️</span>
+</div>
+
+<div class="app">
+
+  <!-- Page 1 : Login -->
+  <div class="card login" id="page1">
+    <div class="year-box">2026</div>
+    <div class="tree-emoji">🎄</div>
+    <h1 class="title">Special Gift</h1>
+
+    <input type="password" id="password" placeholder="😍تاريخ عيد ميلادك يروح قلبي">
+    <button onclick="goNext()">دخول</button>
+
+    <div class="icons">💕 🌍 🩺 ⚕️</div>
+  </div>
+
+  <!-- Page 2 : Message -->
+  <div class="card hidden" id="page2">
+  <h2>سنة جديدة… وإنت معانا 🤍</h2>
+
+    <p>
+سنة جديدة بتبدأ،  
+وأنا حابب أقولك كلمة  
+من غير مناسبات ولا حاجة.  
+
+3 سنين صحوبية،  
+ومش أي 3 سنين،  
+سنين فيها ضحك،  
+وفيها ضغط،  
+وفيها مواقف كتير.  
+
+اللي يفرق معايا بجد  
+إنك دايمًا موجود،  
+مش بالكلام،  
+بالفعل.  
+
+في أي وقت احتاجتك فيه  
+كنت جنبّي،  
+من غير ما أطلب،  
+ومن غير حسابات.  
+
+إنت من الناس  
+اللي وجودها يطمن،  
+واللي الواحد يعرف  
+إنه مش لوحده.  
+
+مش كل الناس  
+ينفع يتقال عليهم  
+أصحاب بجد،  
+بس إنت واحد منهم.  
+
+السنة دي بنبدأها  
+وإحنا لسه سوا،  
+وده في حد ذاته  
+حاجة كبيرة.  
+
+ربنا يديم الصحبة دي،  
+ويفضل الظهر دايمًا موجود 🤍
+</p>
+
+
+<div class="study-quotes">
+  <p>• الجدعنة مش كلام… مواقف</p>
+  <p>• الصاحب اللي يقف جنبك وقت اللزوم كنز</p>
+  <p>• طول ما إحنا سوا… أي حاجة تعدّي 🤍</p>
+</div>
+
+
+
+
+    <div class="scroll-hint">
+      <span class="arrow">↓</span>
+      <span class="text">كمّل</span>
+    </div>
+
+    <button onclick="goNext2()">كمل يروحقلبي </button>
+  </div>
+
+  <!-- Page 3 : Final -->
+  <div class="card special-bg hidden" id="page3">
+    <h1 class="name">A5oya 🤍</h1>
+
+    <p class="final-message">
+مش بعرف أرتّب كلام كبير،  
+بس اللي متأكد منه  
+إنك واحد من أقرب الناس  
+ليّا.  
+
+3 سنين عدّوا،  
+وفي كل موقف  
+كنت بتثبت إنك  
+صاحب يعتمد عليه.  
+
+واقف في الضيق  
+قبل الفرح،  
+وفي الجد  
+قبل الهزار.  
+
+مش محتاج أتكلم كتير  
+عشان أوضح،  
+إنت عارف قيمتك  
+وعارف مكانتك.  
+
+وجودك في حياتي  
+فرق،  
+وحسّسني دايمًا  
+إن في ضهر.  
+
+وأيًّا كان اللي جاي،  
+عارف إننا  
+هنعدّي سوا  
+زي كل مرة 🤍
+</p>
+
+    <div class="dream-line">
+     الصحبة الحقيقية… بتعيش 🤍
+    </div>
+
+    <div class="scroll-hint">
+      <span class="arrow">↓</span>
+      <span class="text">آخر حاجة</span>
+    </div>
+
+    <div class="memory-box">
+      <img src="bac.jpg" alt="memory">
+    </div>
+
+    <button class="fixed-finish" onclick="finish()">إنهاء</button>
+  </div>
+
+</div>
+
+<!-- Final Screen -->
+<div class="overlay hidden" id="finalScreen">
+  <div class="finalBox">
+    <div class="date">Happy New Year🤍</div>
+    <div class="countdown" id="countdown">2026</div>
+  </div>
+</div>
+
+<audio id="bgMusic" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<canvas id="snowCanvas"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
